@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">حسابة</string>
+
+    <!-- Modes -->
+    <string name="mode_calculator">الحاسبة</string>
+    <string name="mode_converter">المحول</string>
+    <string name="mode_scientific">علمية</string>
+    <string name="mode_basic">أساسية</string>
+
+    <!-- Actions & Controls -->
+    <string name="cd_history">عرض سجل العمليات</string>
+    <string name="cd_settings">الإعدادات</string>
+    <string name="cd_backspace">حذف آخر رمز</string>
+    <string name="cd_clear_all">مسح الكل</string>
+    <string name="cd_copy_result">نسخ النتيجة</string>
+    <string name="cd_toggle_scientific">تبديل الوضع العلمي</string>
+    <string name="cd_swap_units">تبديل الوحدتين</string>
+    <string name="cd_delete_item">حذف العملية</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_memory_indicator">قيمة محفوظة في الذاكرة</string>
+
+    <!-- History -->
+    <string name="history_title">سجل العمليات</string>
+    <string name="history_clear">مسح السجل</string>
+    <string name="history_empty_title">لا توجد عمليات بعد</string>
+    <string name="history_empty_hint">كل عملية تحسبها ستظهر هنا لتعود إليها بسهولة</string>
+    <string name="history_recalled">تم استدعاء النتيجة</string>
+    <string name="history_cleared">تم مسح السجل</string>
+
+    <!-- Feedback & Errors -->
+    <string name="copied_to_clipboard">تم نسخ النتيجة</string>
+    <string name="error_divide_by_zero">لا يمكن القسمة على صفر</string>
+    <string name="error_invalid_expression">صيغة غير صالحة</string>
+    <string name="error_out_of_domain">قيمة خارج النطاق الرياضي</string>
+    <string name="error_overflow">تجاوز الحد الأقصى للأرقام</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_system">تلقائي</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_digits">شكل الأرقام</string>
+    <string name="digits_western">غربية (123)</string>
+    <string name="digits_arabic_indic">عربية هندية (١٢٣)</string>
+    <string name="settings_angle_unit">وحدة الزوايا</string>
+    <string name="angle_deg">درجة (DEG)</string>
+    <string name="angle_rad">راديان (RAD)</string>
+    <string name="angle_deg_short">درجة</string>
+    <string name="angle_rad_short">راديان</string>
+    <string name="settings_precision">الخانات العشرية</string>
+    <string name="precision_auto">تلقائي</string>
+    <string name="settings_haptics">الاهتزاز عند الضغط</string>
+    <string name="settings_haptics_desc">استجابة لمسية خفيفة مع كل مفتاح</string>
+
+    <!-- Converter -->
+    <string name="converter_from">من</string>
+    <string name="converter_to">إلى</string>
+    <string name="converter_formula_prefix">المعامل:</string>
+    <string name="cat_length">الطول</string>
+    <string name="cat_weight">الوزن</string>
+    <string name="cat_temperature">الحرارة</string>
+    <string name="cat_area">المساحة</string>
+    <string name="cat_data">البيانات</string>
+    <string name="cat_time">الوقت</string>
+
+    <!-- Memory -->
+    <string name="memory_saved">تم الحفظ في الذاكرة</string>
+    <string name="memory_cleared">تم مسح الذاكرة</string>
+    <string name="memory_label">الذاكرة</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "حسابة",
+  "description": "آلة حاسبة عربية أنيقة وسريعة تدعم الوضع العلمي وسجل العمليات ومحول الوحدات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
